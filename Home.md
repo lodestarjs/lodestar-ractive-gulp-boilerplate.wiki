@@ -11,8 +11,9 @@ This boilerplate provides you with a quick set up for lodestar-ractive. So far, 
 
 ### Boilerplate usage
 
-- `npm run start` will run the boilerplate in 'dev mode', this will compile your app and then watch for changes.
+- `npm run start` will run the boilerplate in 'dev mode', this will compile your app, start a server with live reload at `localhost:8080` and watch for changes.
 - `npm run build` will do the same as the default gulp task, except the files will not be watched and minified js files will also be available.
+- `npm run server` will run gulp-connect which provides you with a live-reload instance of your dist on localhost:8080, `npm run start` will do this automatically.
 
 ### Documentation
 

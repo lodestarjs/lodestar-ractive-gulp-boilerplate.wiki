@@ -16,6 +16,16 @@ This boilerplate provides you with a quick set up for lodestar-ractive. So far, 
 - `npm run build` will do the same as the default gulp task, except the files will not be watched and minified js files will also be available.
 - `npm run server` will run gulp-connect which provides you with a live-reload instance of your dist on localhost:8080, `npm run start` will do this automatically.
 
+
+### Project Structure
+
+- JS Entry: app/main.js
+ - Controllers : app/controllers/
+- HTML Entry: app/index.html
+ - Views : app/views
+  - Views will get compiled to a the file `templates.js` which provides your app with the variable `Templates`.
+
+
 ### Documentation
 
 Sorry about the lack of documentation but there will be more updates soon!

@@ -29,3 +29,8 @@ This boilerplate provides you with a quick set up for lodestar-ractive. So far, 
 ### Documentation
 
 Sorry about the lack of documentation but there will be more updates soon!
+
+
+### TODO
+
+- Add Test framework e.g. Testem or Karama

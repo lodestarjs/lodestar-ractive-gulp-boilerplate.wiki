@@ -7,6 +7,7 @@ Welcome to the lodestar-ractive-gulp-boilerplate wiki!
 This boilerplate provides you with a quick set up for lodestar-ractive. So far, it mainly provides you with:
 - Precompiling views
 - Converting ES6 to ES5 using Babel
+- Giving you a test server, at `localhost:8080`, to see what your your compiled app looks like with live-reload enabled
 
 
 ### Boilerplate usage

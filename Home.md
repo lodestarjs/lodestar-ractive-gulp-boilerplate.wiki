@@ -10,6 +10,7 @@ This boilerplate provides you with a quick set up for lodestar-ractive. So far, 
 - Bundling / 'rolling up' of modules using Rollup
 - Giving you a test server, at `localhost:8080`, to see what your your compiled app looks like with live-reload enabled
 
+**Note:** Only edit files in the `app` folder as anything changed in the `dist` folder will be destroyed on recompilation.
 
 ### Boilerplate usage
 

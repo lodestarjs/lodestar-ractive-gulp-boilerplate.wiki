@@ -33,4 +33,4 @@ Sorry about the lack of documentation but there will be more updates soon!
 
 ### TODO
 
-- Add Test framework e.g. Testem or Karama
+- Add Test framework e.g. Testem or Karma

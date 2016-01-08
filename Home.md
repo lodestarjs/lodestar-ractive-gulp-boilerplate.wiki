@@ -27,7 +27,10 @@ This boilerplate provides you with a quick set up for lodestar-ractive. So far, 
  - Views: app/views/
   - Views will get compiled to a the file `templates.js` which provides your app with the variable `Templates`.
 
+## CSS
 
+We haven't added anything todo with CSS e.g. less or stylus as there are to many preprocessor to make everybody happy. Instead, in the future we may be making a Yeoman generator for lodestar-ractive to make setup even easier.
+ 
 ### Documentation
 
 Sorry about the lack of documentation but there will be more updates soon!

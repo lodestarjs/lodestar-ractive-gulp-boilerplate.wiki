@@ -22,7 +22,7 @@ This boilerplate provides you with a quick set up for lodestar-ractive. So far, 
 - JS Entry: app/main.js
  - Controllers : app/controllers/
 - HTML Entry: app/index.html
- - Views : app/views
+ - Views: app/views
   - Views will get compiled to a the file `templates.js` which provides your app with the variable `Templates`.
 
 
